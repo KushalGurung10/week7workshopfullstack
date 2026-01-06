@@ -4,20 +4,17 @@ $username = 'root';
 $password = '';
 $database = 'herald_db';
 
-// $server = 'localhost';
-// $username = 'np03cs4a240259';
-// $password = 'nluPZuf3Ji';
-// $database = 'herald_db'; 
-
 try {
     $pdo = new PDO(
         "mysql:host=$server;dbname=$database;charset=utf8mb4",
         $username,
         $password,
-        [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
+        [
+            PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+            PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
+        ]
     );
 } catch (PDOException $e) {
     die("Connection Failed: " . $e->getMessage());
 }
 ?>
-

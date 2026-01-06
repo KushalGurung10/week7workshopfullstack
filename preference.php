@@ -12,6 +12,7 @@ if (isset($_POST['theme'])) {
 }
 ?>
 
+<h2>Change Theme</h2>
 <form method="post">
     Select Theme:
     <select name="theme">
@@ -20,3 +21,5 @@ if (isset($_POST['theme'])) {
     </select>
     <button>Save Preference</button>
 </form>
+
+<a href="dashboard.php">Back to Dashboard</a>
